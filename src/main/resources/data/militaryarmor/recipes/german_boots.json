@@ -1,6 +1,16 @@
 {
-  "parent": "item/generated",
-  "textures": {
-    "layer0": "militaryarmor:item/german_boots"
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "W W",
+    "W W"
+  ],
+  "key": {
+    "W": {
+      "item": "minecraft:green_wool"
+    }
+  },
+  "result": {
+    "item": "militaryarmor:german_boots"
   }
 }
